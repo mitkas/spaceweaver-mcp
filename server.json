@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mitkas/spaceweaver",
+  "title": "Spaceweaver",
+  "description": "Let your agent read and edit your Spaceweaver board, an infinite canvas for designers on Mac.",
+  "repository": {
+    "url": "https://github.com/mitkas/spaceweaver-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://spaceweaver.app",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/mitkas/spaceweaver-mcp/releases/download/v1.0.0/spaceweaver.mcpb",
+      "fileSha256": "774f5e45430cd3f81e239501e0ca59d520561f69e6e66e83f7390ca0614773bd",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

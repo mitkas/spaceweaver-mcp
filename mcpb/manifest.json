@@ -1,0 +1,112 @@
+{
+  "manifest_version": "0.3",
+  "name": "spaceweaver",
+  "display_name": "Spaceweaver",
+  "version": "1.0.0",
+  "description": "Let your agent work on your Spaceweaver board: read it, add to it and draw screens.",
+  "long_description": "Spaceweaver is an infinite canvas for designers on Mac. This extension connects your agent to it: the agent reads the board you have open, adds notes, links, shapes and screen designs, and answers your comments.\n\nYou need the Spaceweaver app, from [spaceweaver.app](https://spaceweaver.app). Open it once before you use this extension. The extension starts the MCP server that comes inside the app; it holds no copy of the app.",
+  "author": {
+    "name": "Spaceweaver",
+    "email": "hello@spaceweaver.app",
+    "url": "https://spaceweaver.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mitkas/spaceweaver-mcp.git"
+  },
+  "homepage": "https://spaceweaver.app",
+  "documentation": "https://github.com/mitkas/spaceweaver-mcp",
+  "support": "https://github.com/mitkas/spaceweaver-mcp/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server/index.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "list_projects",
+      "description": "List your Spaces and which one is open"
+    },
+    {
+      "name": "get_canvas",
+      "description": "The layout of a board: sections and cards"
+    },
+    {
+      "name": "get_selection",
+      "description": "What you have selected in Spaceweaver"
+    },
+    {
+      "name": "read",
+      "description": "Read cards, notes, pictures, comments and designs"
+    },
+    {
+      "name": "search",
+      "description": "Find cards by text or date"
+    },
+    {
+      "name": "render",
+      "description": "A picture of part of the board or of a design"
+    },
+    {
+      "name": "add_link",
+      "description": "Add a link card"
+    },
+    {
+      "name": "add_file",
+      "description": "Add a picture, PDF, video or Markdown file"
+    },
+    {
+      "name": "list_tasks",
+      "description": "List tasks in notes and comments"
+    },
+    {
+      "name": "get_changes_since",
+      "description": "What changed since an earlier call"
+    },
+    {
+      "name": "batch",
+      "description": "Edit the board: notes, text, colours, sections, arrows, shapes, comments"
+    },
+    {
+      "name": "usage_report",
+      "description": "A summary of the app's activity log, if you keep one"
+    },
+    {
+      "name": "create_design",
+      "description": "Draw a screen from HTML as editable layers"
+    },
+    {
+      "name": "read_design",
+      "description": "Where a design's frames and layers ended up"
+    },
+    {
+      "name": "update_design",
+      "description": "Change layers of a design"
+    }
+  ],
+  "keywords": [
+    "canvas",
+    "whiteboard",
+    "design",
+    "notes",
+    "macos"
+  ],
+  "license": "MIT",
+  "privacy_policies": [
+    "https://spaceweaver.app/privacy"
+  ],
+  "compatibility": {
+    "platforms": [
+      "darwin"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

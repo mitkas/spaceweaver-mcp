@@ -2,7 +2,7 @@
 
 Connect Claude, Codex or any other agent that speaks MCP to [Spaceweaver](https://spaceweaver.app), an infinite canvas for designers on Mac. Your agent reads the board, adds notes, links, shapes and screen designs to it, and answers your comments, while you work on the same board.
 
-The MCP server comes inside the app. There is nothing else to install, no API key and no account. This repository holds the documentation only; the app itself is not open source.
+The MCP server comes inside the app. There is nothing else to install, no API key and no account. This repository holds the documentation and a small [extension file](mcpb) that connects Claude Desktop; the app itself is not open source.
 
 - [Connect your agent](#connect-your-agent)
 - [What to ask](#what-to-ask)
@@ -48,14 +48,14 @@ codex mcp add spaceweaver -- "$HOME/Library/Application Support/Spaceweaver/bin/
 
 ### Claude Desktop
 
-1. In Spaceweaver, open **Settings ▸ Agents** and press **Copy JSON** beside *Other MCP client*.
-2. In Claude, open **Settings ▸ Developer** and press **Edit Config**. It shows you the file `claude_desktop_config.json`.
-3. Paste the JSON. If the file already has `mcpServers`, add only the `spaceweaver` entry to it.
-4. Quit Claude and open it again.
+1. Download [spaceweaver.mcpb](https://github.com/mitkas/spaceweaver-mcp/releases/latest/download/spaceweaver.mcpb).
+2. Open the file with Claude and press **Install**.
+
+The file holds no copy of the app: it starts the server inside the Spaceweaver you installed. If you added Spaceweaver to `claude_desktop_config.json` before, take it out there, or Claude will list its tools twice.
 
 ### Cursor, Zed and others
 
-Press **Copy JSON** in the same place and paste it into your client's MCP settings. It looks like this, with your own user name:
+In Spaceweaver, open **Settings ▸ Agents**, press **Copy JSON** beside *Other MCP client*, and paste it into your client's MCP settings. It looks like this, with your own user name:
 
 ```json
 {
@@ -143,4 +143,4 @@ Still stuck, or something here is wrong? Open an issue, or write to [hello@space
 
 ## Licence
 
-The text and examples in this repository are under the [MIT licence](LICENSE). Spaceweaver, the app, has its own [terms](https://spaceweaver.app/terms).
+Everything in this repository is under the [MIT licence](LICENSE). Spaceweaver, the app, has its own [terms](https://spaceweaver.app/terms).
